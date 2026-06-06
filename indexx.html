@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECHFEST // 3D PORTAL</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Three.js Canvas Container -->
+    <canvas id="webgl-canvas"></canvas>
+
+    <!-- Overlay UI Elements -->
+    <nav>
+        <div class="logo">TF // 30</div>
+        <ul class="nav-links">
+            <li><a href="#home">Core</a></li>
+            <li><a href="#about">Nexus</a></li>
+            <li><a href="#register">Uplink</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="home" class="scroll-section">
+            <div class="content-box">
+                <h1 class="glitch" data-text="TECHFEST 30">TECHFEST 30</h1>
+                <p>Enter the next dimension of human innovation. Scroll to initiate systemic matrix calibration.</p>
+            </div>
+        </section>
+
+        <section id="about" class="scroll-section">
+            <div class="content-box left-aligned">
+                <h2>THE QUANTUM NEXUS</h2>
+                <p>30 years of connecting visionary minds, disruptive tech, and high-octane engineering arenas into a singular ecosystem.</p>
+            </div>
+        </section>
+
+        <section id="register" class="scroll-section">
+            <div class="content-box">
+                <h2>ESTABLISH UPLINK</h2>
+                <button class="cta-btn">Initialize Registration</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Include Three.js via CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
